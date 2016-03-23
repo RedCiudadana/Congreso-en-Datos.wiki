@@ -12,3 +12,8 @@
 * Comisiones
 * Distritos
 * Leyes
+
+### Diputados
+
+* Diputados
+* Imagenes
